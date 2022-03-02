@@ -33,5 +33,11 @@ Dark Shadow focuses on the gameplay much more than anything. Any level of staff 
 
 ***How to join server (Bedrock/pocket edition)***
 
+1. Open Minecraft
+
+2. Click on **Play**
+
+3. Click on the option **Servers**
+
 
 
