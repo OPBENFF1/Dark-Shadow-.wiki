@@ -28,7 +28,7 @@ Dark Shadow focuses on the gameplay much more than anything. Any level of staff 
 5. Now join the Minecraft server, open the chat  and type /register password.
 (NOTE: Choose a strong password for your safety)
 
-6. You will be spawned in the Dark Shadow Spawn Area. Explore the place a bit and find Section I
+6. You will be spawned in the Dark Shadow Spawn Area.
 
 
 ***How to join server (Bedrock/pocket edition)***
@@ -41,7 +41,9 @@ Dark Shadow focuses on the gameplay much more than anything. Any level of staff 
 
 4. Click on **Add Server**
 
-5. 
+5. Type the IP which is **192.168.29.6** and the port **25665**
+
+6. You will be spawned in the Dark Shadow Spawn Area.
 
 
 
