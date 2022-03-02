@@ -39,5 +39,9 @@ Dark Shadow focuses on the gameplay much more than anything. Any level of staff 
 
 3. Click on the option **Servers**
 
+4. Click on **Add Server**
+
+5. 
+
 
 
