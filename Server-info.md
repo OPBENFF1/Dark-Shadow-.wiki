@@ -14,3 +14,6 @@ Dark Shadow focuses on the gameplay much more than anything. Any level of staff 
 * Regular events & Giveaways on [Discord](https://discord.gg/UV2Qy2feqp)
 * Crates (more coming soon)
 
+
+***How to join Club Colony SMP? (Java Edition)***
+
