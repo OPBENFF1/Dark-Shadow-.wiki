@@ -17,3 +17,21 @@ Dark Shadow focuses on the gameplay much more than anything. Any level of staff 
 
 ***How to join Club Colony SMP? (Java Edition)***
 
+1. Open Minecraft
+
+2. Click on multiplayer
+
+3. Then click on Add server
+
+4. Copy this IP:192.168.29.6 and paste it in Server Address
+
+5. Now join the Minecraft server, open the chat  and type /register password.
+(NOTE: Choose a strong password for your safety)
+
+6. You will be spawned in the Dark Shadow Spawn Area. Explore the place a bit and find Section I
+
+
+***How to join server (Bedrock/pocket edition)***
+
+
+
