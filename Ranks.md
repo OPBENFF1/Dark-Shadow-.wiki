@@ -16,10 +16,14 @@ There are more ranks that can not be obtained easily. Those are:-
 **Booster**
 
 * Required parameters:- Boost our discord server with a minimum of one boost.
-* Can sethome at 5 different places.
-* Gets ingame money of $25,000 per boost.
+* Can set home at 5 different places.
+* Gets in-game money of $25,000 per boost.
 
 **Admin**
+
+* Be online for 5 hours min.
+* Fill out the google form.
+* Get access to the server settings.
 
 
 
