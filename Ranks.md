@@ -19,6 +19,10 @@ There are more ranks that can not be obtained easily. Those are:-
 * Can sethome at 5 different places.
 * Gets ingame money of $25,000 per boost.
 
+**Admin**
+
+
+
 
 
 
