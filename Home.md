@@ -1,4 +1,4 @@
-                                                      Welcome to the Dark-Shadow- wiki!
+                 Welcome to the Dark-Shadow- wiki!
 ![standard (1)](https://user-images.githubusercontent.com/100059906/156404776-da8f4b73-117d-4b3c-84b1-f37cff574f10.gif)
 
 
