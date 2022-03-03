@@ -4,3 +4,5 @@
 
 [Server info](https://github.com/OPBENFF1/Dark-Shadow-/wiki/Server-info)
 
+[Ranks](https://github.com/OPBENFF1/Dark-Shadow-/wiki/Ranks)
+
